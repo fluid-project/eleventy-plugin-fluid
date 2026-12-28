@@ -51,7 +51,7 @@
     "browserslist": "^4.23.3",
     "esbuild": "^0.28.0",
     "fast-glob": "^3.3.3",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "i18n-js": "^4.5.0",
     "just-safe-get": "^4.2.0",
     "lightningcss": "^1.26.0",
